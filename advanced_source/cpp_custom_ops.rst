@@ -873,6 +873,17 @@ Let's author a ``myadd_out(a, b, out)`` operator, which writes the contents of `
   Do not return any mutated Tensors as outputs of the operator as this will
   cause incompatibility with PyTorch subsystems like ``torch.compile``.
 
+.. note::
+   Making a custom operator compatible with ``torch.compile`` does not speed up
+   the custom operator itself—benchmarking the operator in isolation with and
+   without ``torch.compile`` will not show a speedup (and ``torch.compile``
+   still incurs non-zero compilation time).
+
+   Instead, ``torch.compile`` support allows the compiler to trace through the
+   custom operator without introducing a **graph break**. Avoiding graph breaks
+   is important for end-to-end model performance, especially when the custom
+   operator is called inside a larger compiled model or deeply nested in the
+   call stack.
 Conclusion
 ----------
 In this tutorial, we went over the recommended approach to integrating Custom C++
