@@ -33,6 +33,12 @@ number of training epochs. The goal is to trade off performance
 (accuracy on the validation set) and model size (the number of
 model parameters).
 
+.. note::
+   This tutorial is not run when the site is built, so it shows no outputs.
+   The ``linear_operator`` library used by BoTorch and GPyTorch, up to
+   version 0.6.1, uses ``torch.jit.script``, which was removed in PyTorch 2.16.
+   It needs a newer ``linear_operator`` release or an earlier PyTorch.
+
 This tutorial makes use of the following PyTorch libraries:
 
 - `PyTorch Lightning <https://github.com/PyTorchLightning/pytorch-lightning>`__ (specifying the model and training loop)
