@@ -22,6 +22,10 @@ NOT_RUN = [
     "beginner_source/examples_autograd/polynomial_custom_function",
     "intermediate_source/dqn_with_rnn_tutorial", #not working on 2.8 release reenable after 3514
     "intermediate_source/mnist_train_nas",  # used by ax_multiobjective_nas_tutorial.py
+    # Imports linear_operator (via Ax, BoTorch and GPyTorch), whose releases up to 0.6.1 use
+    # torch.jit.script, removed in PyTorch 2.16. Re-enable once a release includes
+    # cornellius-gp/linear_operator#134.
+    "intermediate_source/ax_multiobjective_nas_tutorial",
     "intermediate_source/torch_compile_conv_bn_fuser",
     "advanced_source/usb_semisup_learn", # fails with CUDA OOM error, should try on a different worker
     "unstable_source/gpu_direct_storage", # requires specific filesystem + GPUDirect Storage to be set up

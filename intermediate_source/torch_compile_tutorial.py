@@ -21,9 +21,8 @@ Introduction to ``torch.compile``
 # ``torch.compile`` is available in PyTorch 2.0 and later.
 #
 # This introduction covers basic ``torch.compile`` usage
-# and demonstrates the advantages of ``torch.compile`` over
-# our previous PyTorch compiler solution,
-# `TorchScript <https://pytorch.org/docs/stable/jit.html>`__.
+# and the advantages of ``torch.compile`` over
+# our previous PyTorch compiler solution, TorchScript.
 #
 # For an end-to-end example on a real model, check out our `end-to-end torch.compile tutorial <https://pytorch.org/tutorials/intermediate/torch_compile_full_example.html>`__.
 #
@@ -220,19 +219,18 @@ print("~" * 10)
 # Benefits over TorchScript
 # -------------------------
 #
-# Why should we use ``torch.compile`` over TorchScript? Primarily, the
-# advantage of ``torch.compile`` lies in its ability to handle
-# arbitrary Python code with minimal changes to existing code.
+# ``torch.compile`` replaces TorchScript, whose public Python APIs
+# (``torch.jit.script``, ``torch.jit.trace`` and others) were deprecated in
+# PyTorch 2.5 and removed in PyTorch 2.16. To export a model for deployment,
+# use `torch.export <https://docs.pytorch.org/tutorials/intermediate/torch_export_tutorial.html>`__.
 #
-# Compare to TorchScript, which has a tracing mode (``torch.jit.trace``) and
-# a scripting mode (``torch.jit.script``). Tracing mode is susceptible to
-# silent incorrectness, while scripting mode requires significant code changes
-# and will raise errors on unsupported Python code.
-#
-# For example, TorchScript tracing silently fails on data-dependent control flow
-# (the ``if x.sum() < 0:`` line below)
-# because only the actual control flow path is traced.
-# In comparison, ``torch.compile`` is able to correctly handle it.
+# The main advantage of ``torch.compile`` is that it handles arbitrary Python
+# code with minimal changes. TorchScript's tracing mode recorded only the
+# control flow path taken by the example inputs, so it silently got
+# data-dependent control flow wrong, like the ``if x.sum() < 0:`` line below.
+# Its scripting mode handled such control flow, but required type annotations
+# and raised errors on unsupported Python code. ``torch.compile`` handles both
+# cases without code changes.
 
 
 def f1(x, y):
@@ -251,25 +249,15 @@ def test_fns(fn1, fn2, args):
 inp1 = torch.randn(5, 5)
 inp2 = torch.randn(5, 5)
 
-traced_f1 = torch.jit.trace(f1, (inp1, inp2))
-print("traced 1, 1:", test_fns(f1, traced_f1, (inp1, inp2)))
-print("traced 1, 2:", test_fns(f1, traced_f1, (-inp1, inp2)))
-
+# Both branches are correct, whichever one the first call takes.
 compile_f1 = torch.compile(f1)
 print("compile 1, 1:", test_fns(f1, compile_f1, (inp1, inp2)))
 print("compile 1, 2:", test_fns(f1, compile_f1, (-inp1, inp2)))
 print("~" * 10)
 
 ######################################################################
-# TorchScript scripting can handle data-dependent control flow,
-# but it can require major code changes and will raise errors when unsupported Python
-# is used.
-#
-# In the example below, we forget TorchScript type annotations and we receive
-# a TorchScript error because the input type for argument ``y``, an ``int``,
-# does not match with the default argument type, ``torch.Tensor``.
-# In comparison, ``torch.compile`` works without requiring any type annotations.
-
+# Scripting would have needed a type annotation for ``y`` below, an ``int``
+# rather than the default ``torch.Tensor``. ``torch.compile`` needs none.
 
 import traceback as tb
 
@@ -282,12 +270,6 @@ def f2(x, y):
 
 inp1 = torch.randn(5, 5)
 inp2 = 3
-
-script_f2 = torch.jit.script(f2)
-try:
-    script_f2(inp1, inp2)
-except:
-    tb.print_exc()
 
 compile_f2 = torch.compile(f2)
 print("compile 2:", test_fns(f2, compile_f2, (inp1, inp2)))
@@ -412,7 +394,7 @@ bar_fixed(inp1, -inp2)
 # ------------
 #
 # In this tutorial, we introduced ``torch.compile`` by covering
-# basic usage, demonstrating speedups over eager mode, comparing to TorchScript,
+# basic usage, demonstrating speedups over eager mode, its advantages over TorchScript,
 # and briefly describing graph breaks.
 #
 # For an end-to-end example on a real model, check out our `end-to-end torch.compile tutorial <https://pytorch.org/tutorials/intermediate/torch_compile_full_example.html>`__.
