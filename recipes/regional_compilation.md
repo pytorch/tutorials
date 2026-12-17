@@ -96,7 +96,7 @@ are continually working on reducing cold start compilation time.
 # %%%%%%RUNNABLE_CODE_REMOVED%%%%%%
 ```
 
-**Total running time of the script:** (0 minutes 0.002 seconds)
+**Total running time of the script:** (0 minutes 0.003 seconds)
 
 [`Download Jupyter notebook: regional_compilation.ipynb`](../_downloads/cbd5804c4553cb4a23dc24137bde6077/regional_compilation.ipynb)
 

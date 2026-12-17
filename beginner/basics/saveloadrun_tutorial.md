@@ -37,22 +37,32 @@ torch.save(model.state_dict(), 'model_weights.pth')
 Downloading: "https://download.pytorch.org/models/vgg16-397923af.pth" to /var/lib/ci-user/.cache/torch/hub/checkpoints/vgg16-397923af.pth
 
  0%| | 0.00/528M [00:00<?, ?B/s]
- 7%|▋ | 35.2M/528M [00:00<00:01, 369MB/s]
- 13%|█▎ | 70.5M/528M [00:00<00:01, 352MB/s]
- 20%|█▉ | 104M/528M [00:00<00:01, 320MB/s]
- 26%|██▌ | 135M/528M [00:00<00:01, 322MB/s]
- 32%|███▏ | 168M/528M [00:00<00:01, 329MB/s]
- 38%|███▊ | 200M/528M [00:00<00:01, 326MB/s]
- 44%|████▎ | 231M/528M [00:00<00:00, 319MB/s]
- 50%|████▉ | 262M/528M [00:00<00:00, 315MB/s]
- 56%|█████▌ | 297M/528M [00:00<00:00, 332MB/s]
- 63%|██████▎ | 331M/528M [00:01<00:00, 339MB/s]
- 69%|██████▉ | 363M/528M [00:01<00:00, 338MB/s]
- 75%|███████▌ | 398M/528M [00:01<00:00, 345MB/s]
- 83%|████████▎ | 437M/528M [00:01<00:00, 364MB/s]
- 89%|████████▉ | 472M/528M [00:01<00:00, 350MB/s]
- 96%|█████████▌| 506M/528M [00:01<00:00, 318MB/s]
-100%|██████████| 528M/528M [00:01<00:00, 333MB/s]
+ 4%|▎ | 19.6M/528M [00:00<00:02, 205MB/s]
+ 8%|▊ | 42.2M/528M [00:00<00:02, 224MB/s]
+ 12%|█▏ | 63.6M/528M [00:00<00:02, 223MB/s]
+ 16%|█▌ | 85.0M/528M [00:00<00:02, 216MB/s]
+ 20%|██ | 108M/528M [00:00<00:01, 223MB/s]
+ 26%|██▌ | 138M/528M [00:00<00:01, 253MB/s]
+ 31%|███ | 164M/528M [00:00<00:01, 262MB/s]
+ 36%|███▌ | 190M/528M [00:00<00:01, 227MB/s]
+ 40%|████ | 212M/528M [00:00<00:01, 218MB/s]
+ 44%|████▍ | 234M/528M [00:01<00:01, 214MB/s]
+ 48%|████▊ | 254M/528M [00:01<00:01, 208MB/s]
+ 52%|█████▏ | 274M/528M [00:01<00:01, 206MB/s]
+ 56%|█████▌ | 294M/528M [00:01<00:01, 200MB/s]
+ 60%|█████▉ | 314M/528M [00:01<00:01, 202MB/s]
+ 63%|██████▎ | 334M/528M [00:01<00:01, 195MB/s]
+ 67%|██████▋ | 354M/528M [00:01<00:00, 198MB/s]
+ 72%|███████▏ | 378M/528M [00:01<00:00, 213MB/s]
+ 75%|███████▌ | 398M/528M [00:01<00:00, 213MB/s]
+ 79%|███████▉ | 419M/528M [00:02<00:00, 215MB/s]
+ 83%|████████▎ | 440M/528M [00:02<00:00, 215MB/s]
+ 87%|████████▋ | 460M/528M [00:02<00:00, 177MB/s]
+ 91%|█████████ | 478M/528M [00:02<00:00, 146MB/s]
+ 94%|█████████▎| 494M/528M [00:02<00:00, 128MB/s]
+ 96%|█████████▋| 509M/528M [00:02<00:00, 135MB/s]
+ 99%|█████████▉| 523M/528M [00:02<00:00, 107MB/s]
+100%|██████████| 528M/528M [00:03<00:00, 183MB/s]
 ```
 
 To load model weights, you need to create an instance of the same model first, and then load the parameters
@@ -151,7 +161,7 @@ This approach uses Python [pickle](https://docs.python.org/3/library/pickle.html
 - [Saving and Loading a General Checkpoint in PyTorch](https://pytorch.org/tutorials/recipes/recipes/saving_and_loading_a_general_checkpoint.html)
 - [Tips for loading an nn.Module from a checkpoint](https://pytorch.org/tutorials/recipes/recipes/module_load_state_dict_tips.html?highlight=loading%20nn%20module%20from%20checkpoint)
 
-**Total running time of the script:** (0 minutes 4.944 seconds)
+**Total running time of the script:** (0 minutes 6.345 seconds)
 
 [`Download Jupyter notebook: saveloadrun_tutorial.ipynb`](../../_downloads/11f1adacb7d237f2041ce267ac38abb6/saveloadrun_tutorial.ipynb)
 

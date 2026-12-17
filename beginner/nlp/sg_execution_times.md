@@ -1,10 +1,10 @@
 # Computation times
 
-**00:05.598** total execution time for 5 files **from beginner/nlp**:
+**00:05.730** total execution time for 5 files **from beginner/nlp**:
 
 | Example | Time | Mem (MB) |
 | --- | --- | --- |
-| [Advanced: Making Dynamic Decisions and the Bi-LSTM CRF](advanced_tutorial.html#sphx-glr-beginner-nlp-advanced-tutorial-py) (`advanced_tutorial.py`) | 00:05.587 | 0.0 |
+| [Advanced: Making Dynamic Decisions and the Bi-LSTM CRF](advanced_tutorial.html#sphx-glr-beginner-nlp-advanced-tutorial-py) (`advanced_tutorial.py`) | 00:05.719 | 0.0 |
 | [Introduction to PyTorch](pytorch_tutorial.html#sphx-glr-beginner-nlp-pytorch-tutorial-py) (`pytorch_tutorial.py`) | 00:00.003 | 0.0 |
 | [Deep Learning with PyTorch](deep_learning_tutorial.html#sphx-glr-beginner-nlp-deep-learning-tutorial-py) (`deep_learning_tutorial.py`) | 00:00.003 | 0.0 |
 | [Word Embeddings: Encoding Lexical Semantics](word_embeddings_tutorial.html#sphx-glr-beginner-nlp-word-embeddings-tutorial-py) (`word_embeddings_tutorial.py`) | 00:00.003 | 0.0 |

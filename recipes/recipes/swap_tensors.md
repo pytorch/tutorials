@@ -135,7 +135,7 @@ use the two new extension points that are gated by
 # %%%%%%RUNNABLE_CODE_REMOVED%%%%%%
 ```
 
-**Total running time of the script:** (0 minutes 0.003 seconds)
+**Total running time of the script:** (0 minutes 0.002 seconds)
 
 [`Download Jupyter notebook: swap_tensors.ipynb`](../../_downloads/8ec147fe4546ad23cb0cefdb015f3352/swap_tensors.ipynb)
 

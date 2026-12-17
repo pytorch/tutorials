@@ -93,7 +93,7 @@ sit tight and have fun going through all of them to learn all there is about the
 # %%%%%%RUNNABLE_CODE_REMOVED%%%%%%
 ```
 
-**Total running time of the script:** (0 minutes 0.003 seconds)
+**Total running time of the script:** (0 minutes 0.002 seconds)
 
 [`Download Jupyter notebook: export_control_flow_model_to_onnx_tutorial.ipynb`](../../_downloads/1c5e336a8b06aec51ee1f67538b41344/export_control_flow_model_to_onnx_tutorial.ipynb)
 
