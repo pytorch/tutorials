@@ -24,7 +24,7 @@ If you're using torchvision<=0.15, please follow
 The reference scripts for training object detection, instance
 segmentation and person keypoint detection allows for easily supporting
 adding new custom datasets. The dataset should inherit from the standard
-[`torch.utils.data.Dataset`](https://docs.pytorch.org/docs/stable/data.html#torch.utils.data.Dataset) class, and implement `__len__` and
+[`torch.utils.data.Dataset`](https://docs.pytorch.org/docs/stable/utils/data.html#torch.utils.data.Dataset) class, and implement `__len__` and
 `__getitem__`.
 
 The only specificity that we require is that the dataset `__getitem__`
@@ -103,7 +103,7 @@ Here is one example of a pair of images and segmentation masks
 
 So each image has a corresponding
 segmentation mask, where each color correspond to a different instance.
-Let's write a [`torch.utils.data.Dataset`](https://docs.pytorch.org/docs/stable/data.html#torch.utils.data.Dataset) class for this dataset.
+Let's write a [`torch.utils.data.Dataset`](https://docs.pytorch.org/docs/stable/utils/data.html#torch.utils.data.Dataset) class for this dataset.
 In the code below, we are wrapping images, bounding boxes and masks into
 [`torchvision.tv_tensors.TVTensor`](https://docs.pytorch.org/vision/stable/generated/torchvision.tv_tensors.TVTensor.html#torchvision.tv_tensors.TVTensor) classes so that we will be able to apply torchvision
 built-in transformations ([new Transforms API](https://pytorch.org/vision/stable/transforms.html))
@@ -259,7 +259,7 @@ The results look good!
 
 In this tutorial, you have learned how to create your own training
 pipeline for object detection models on a custom dataset. For
-that, you wrote a [`torch.utils.data.Dataset`](https://docs.pytorch.org/docs/stable/data.html#torch.utils.data.Dataset) class that returns the
+that, you wrote a [`torch.utils.data.Dataset`](https://docs.pytorch.org/docs/stable/utils/data.html#torch.utils.data.Dataset) class that returns the
 images and the ground truth boxes and segmentation masks. You also
 leveraged a Mask R-CNN model pre-trained on COCO train2017 in order to
 perform transfer learning on this new dataset.

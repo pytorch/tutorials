@@ -108,7 +108,7 @@ you might have.
 # %%%%%%RUNNABLE_CODE_REMOVED%%%%%%
 ```
 
-**Total running time of the script:** (0 minutes 0.002 seconds)
+**Total running time of the script:** (0 minutes 0.003 seconds)
 
 [`Download Jupyter notebook: fx_profiling_tutorial.ipynb`](../_downloads/945dab6b984b8789385e32187d4a8964/fx_profiling_tutorial.ipynb)
 

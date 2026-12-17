@@ -378,16 +378,17 @@ test_loader = torch.utils.data.DataLoader(dataset2, **test_kwargs)
 
 ```
 0%| | 0.00/9.91M [00:00<?, ?B/s]
-100%|██████████| 9.91M/9.91M [00:00<00:00, 131MB/s]
+ 47%|████▋ | 4.65M/9.91M [00:00<00:00, 45.1MB/s]
+100%|██████████| 9.91M/9.91M [00:00<00:00, 80.8MB/s]
 
  0%| | 0.00/28.9k [00:00<?, ?B/s]
-100%|██████████| 28.9k/28.9k [00:00<00:00, 163MB/s]
+100%|██████████| 28.9k/28.9k [00:00<00:00, 2.23MB/s]
 
  0%| | 0.00/1.65M [00:00<?, ?B/s]
-100%|██████████| 1.65M/1.65M [00:00<00:00, 192MB/s]
+100%|██████████| 1.65M/1.65M [00:00<00:00, 20.3MB/s]
 
  0%| | 0.00/4.54k [00:00<?, ?B/s]
-100%|██████████| 4.54k/4.54k [00:00<00:00, 20.5MB/s]
+100%|██████████| 4.54k/4.54k [00:00<00:00, 30.4MB/s]
 ```
 
 ## A Comparison of Memory Usage
@@ -457,23 +458,23 @@ Test set: Average loss: 0.3756, Accuracy: 8940/10000 (89%)
 
 Train Epoch: 0 [0/60000 (0%)] Loss: 2.349131
 Train Epoch: 0 [4096/60000 (7%)] Loss: 7.946166
-Train Epoch: 0 [8192/60000 (13%)] Loss: 3.233144
-Train Epoch: 0 [12288/60000 (20%)] Loss: 2.598834
-Train Epoch: 0 [16384/60000 (27%)] Loss: 1.939221
-Train Epoch: 0 [20480/60000 (33%)] Loss: 2.493573
-Train Epoch: 0 [24576/60000 (40%)] Loss: 1.980039
-Train Epoch: 0 [28672/60000 (47%)] Loss: 1.619522
-Train Epoch: 0 [32768/60000 (53%)] Loss: 1.298688
-Train Epoch: 0 [36864/60000 (60%)] Loss: 1.223066
-Train Epoch: 0 [40960/60000 (67%)] Loss: 1.267629
-Train Epoch: 0 [45056/60000 (73%)] Loss: 1.153673
-Train Epoch: 0 [49152/60000 (80%)] Loss: 1.011111
-Train Epoch: 0 [53248/60000 (87%)] Loss: 0.882919
-Train Epoch: 0 [57344/60000 (93%)] Loss: 0.794937
+Train Epoch: 0 [8192/60000 (13%)] Loss: 3.233143
+Train Epoch: 0 [12288/60000 (20%)] Loss: 2.598857
+Train Epoch: 0 [16384/60000 (27%)] Loss: 1.939218
+Train Epoch: 0 [20480/60000 (33%)] Loss: 2.493689
+Train Epoch: 0 [24576/60000 (40%)] Loss: 1.980059
+Train Epoch: 0 [28672/60000 (47%)] Loss: 1.621250
+Train Epoch: 0 [32768/60000 (53%)] Loss: 1.306534
+Train Epoch: 0 [36864/60000 (60%)] Loss: 1.218522
+Train Epoch: 0 [40960/60000 (67%)] Loss: 1.246206
+Train Epoch: 0 [45056/60000 (73%)] Loss: 1.167718
+Train Epoch: 0 [49152/60000 (80%)] Loss: 0.996365
+Train Epoch: 0 [53248/60000 (87%)] Loss: 0.885006
+Train Epoch: 0 [57344/60000 (93%)] Loss: 0.776224
 
-Test set: Average loss: 0.5068, Accuracy: 8577/10000 (86%)
+Test set: Average loss: 0.4698, Accuracy: 8690/10000 (87%)
 
-cuDNN version: 92600
+cuDNN version: 92801
 
 Peak memory allocated:
 fused: 1.93GB, unfused: 1.48GB
@@ -481,7 +482,7 @@ Memory allocated at end of forward pass:
 fused: 0.57GB, unfused: 0.95GB
 ```
 
-**Total running time of the script:** (0 minutes 19.212 seconds)
+**Total running time of the script:** (0 minutes 19.843 seconds)
 
 [`Download Jupyter notebook: custom_function_conv_bn_tutorial.ipynb`](../_downloads/e42651bf8aa9a118fc1867c909799393/custom_function_conv_bn_tutorial.ipynb)
 

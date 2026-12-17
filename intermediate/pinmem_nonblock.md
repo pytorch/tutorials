@@ -277,7 +277,7 @@ In the following section, we will explore further how this can be used to accele
 
 ## Additional considerations
 
-PyTorch notoriously provides a [`DataLoader`](https://docs.pytorch.org/docs/stable/data.html#torch.utils.data.DataLoader) class whose constructor accepts a
+PyTorch notoriously provides a [`DataLoader`](https://docs.pytorch.org/docs/stable/utils/data.html#torch.utils.data.DataLoader) class whose constructor accepts a
 `pin_memory` argument.
 Considering our previous discussion on `pin_memory`, you might wonder how the `DataLoader` manages to
 accelerate data transfers if memory pinning is inherently blocking.

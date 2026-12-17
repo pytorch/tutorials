@@ -259,7 +259,7 @@ Likelihood Loss (useful for classifiers), and others.
 # %%%%%%RUNNABLE_CODE_REMOVED%%%%%%
 ```
 
-**Total running time of the script:** (0 minutes 0.002 seconds)
+**Total running time of the script:** (0 minutes 0.003 seconds)
 
 [`Download Jupyter notebook: modelsyt_tutorial.ipynb`](../../_downloads/fe726e041160526cf828806536922cf6/modelsyt_tutorial.ipynb)
 

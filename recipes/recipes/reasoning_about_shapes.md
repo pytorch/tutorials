@@ -32,7 +32,7 @@ forward hook to each layer that prints the shape of the output.
 # %%%%%%RUNNABLE_CODE_REMOVED%%%%%%
 ```
 
-**Total running time of the script:** (0 minutes 0.002 seconds)
+**Total running time of the script:** (0 minutes 0.003 seconds)
 
 [`Download Jupyter notebook: reasoning_about_shapes.ipynb`](../../_downloads/1bba1c0153db192997cdb32f9c312b2c/reasoning_about_shapes.ipynb)
 

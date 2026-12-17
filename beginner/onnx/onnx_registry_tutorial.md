@@ -105,13 +105,13 @@ onnx_program.optimize()
 
 ```
 [torch.onnx] Obtain model graph for `Model()` with `torch.export.export(..., strict=False)`...
-[torch.onnx] Obtain model graph for `Model()` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Obtain model graph for `Model()` with `torch.export.export(..., strict=False)`... [OK]
 [torch.onnx] Run decompositions...
-[torch.onnx] Run decompositions... ✅
+[torch.onnx] Run decompositions... [OK]
 [torch.onnx] Translate the graph into ONNX...
-[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Translate the graph into ONNX... [OK]
 [torch.onnx] Optimize the ONNX graph...
-[torch.onnx] Optimize the ONNX graph... ✅
+[torch.onnx] Optimize the ONNX graph... [OK]
 ```
 
 Now let's inspect the model and verify the model is using the custom implementation.
@@ -125,7 +125,7 @@ print(onnx_program.model)
  ir_version=10,
  opset_imports={'': 20},
  producer_name='pytorch',
- producer_version='2.15.0+cu132',
+ producer_version='2.16.0+cu132',
  domain=None,
  model_version=None,
 >
@@ -200,13 +200,13 @@ onnx_program.optimize()
 
 ```
 [torch.onnx] Obtain model graph for `GeluModel()` with `torch.export.export(..., strict=False)`...
-[torch.onnx] Obtain model graph for `GeluModel()` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Obtain model graph for `GeluModel()` with `torch.export.export(..., strict=False)`... [OK]
 [torch.onnx] Run decompositions...
-[torch.onnx] Run decompositions... ✅
+[torch.onnx] Run decompositions... [OK]
 [torch.onnx] Translate the graph into ONNX...
-[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Translate the graph into ONNX... [OK]
 [torch.onnx] Optimize the ONNX graph...
-[torch.onnx] Optimize the ONNX graph... ✅
+[torch.onnx] Optimize the ONNX graph... [OK]
 ```
 
 Let's inspect the model and verify the model uses op_type `Gelu`
@@ -221,7 +221,7 @@ print(onnx_program.model)
  ir_version=10,
  opset_imports={'com.microsoft': 1, '': 20},
  producer_name='pytorch',
- producer_version='2.15.0+cu132',
+ producer_version='2.16.0+cu132',
  domain=None,
  model_version=None,
 >
@@ -293,20 +293,20 @@ print(onnx_program)
 
 ```
 [torch.onnx] Obtain model graph for `AddAndRoundModel()` with `torch.export.export(..., strict=False)`...
-[torch.onnx] Obtain model graph for `AddAndRoundModel()` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Obtain model graph for `AddAndRoundModel()` with `torch.export.export(..., strict=False)`... [OK]
 [torch.onnx] Run decompositions...
-[torch.onnx] Run decompositions... ✅
+[torch.onnx] Run decompositions... [OK]
 [torch.onnx] Translate the graph into ONNX...
-[torch.onnx] Translate the graph into ONNX... ✅
+[torch.onnx] Translate the graph into ONNX... [OK]
 [torch.onnx] Optimize the ONNX graph...
-[torch.onnx] Optimize the ONNX graph... ✅
+[torch.onnx] Optimize the ONNX graph... [OK]
 ONNXProgram(
  model=
  <
  ir_version=10,
  opset_imports={'': 20},
  producer_name='pytorch',
- producer_version='2.15.0+cu132',
+ producer_version='2.16.0+cu132',
  domain=None,
  model_version=None,
  >
@@ -380,7 +380,7 @@ sit tight and have fun going through all of them to learn all there is about the
 2. [Extending the ONNX exporter operator support](onnx_registry_tutorial.html)
 3. [Export a model with control flow to ONNX](export_control_flow_model_to_onnx_tutorial.html)
 
-**Total running time of the script:** (0 minutes 3.028 seconds)
+**Total running time of the script:** (0 minutes 3.117 seconds)
 
 [`Download Jupyter notebook: onnx_registry_tutorial.ipynb`](../../_downloads/0bd6b9a8e47e1d64e4d20ef356a6095d/onnx_registry_tutorial.ipynb)
 

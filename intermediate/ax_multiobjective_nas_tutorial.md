@@ -35,6 +35,13 @@ number of training epochs. The goal is to trade off performance
 (accuracy on the validation set) and model size (the number of
 model parameters).
 
+Note
+
+This tutorial is not run when the site is built, so it shows no outputs.
+The `linear_operator` library used by BoTorch and GPyTorch, up to
+version 0.6.1, uses `torch.jit.script`, which was removed in PyTorch 2.16.
+It needs a newer `linear_operator` release or an earlier PyTorch.
+
 This tutorial makes use of the following PyTorch libraries:
 
 - [PyTorch Lightning](https://github.com/PyTorchLightning/pytorch-lightning) (specifying the model and training loop)
@@ -229,8 +236,6 @@ for their help with integrating TorchX with Ax.
 ```
 # %%%%%%RUNNABLE_CODE_REMOVED%%%%%%
 ```
-
-**Total running time of the script:** (0 minutes 0.002 seconds)
 
 [`Download Jupyter notebook: ax_multiobjective_nas_tutorial.ipynb`](../_downloads/ad03db8275f44695d56f05ca66e808fa/ax_multiobjective_nas_tutorial.ipynb)
 
