@@ -37,18 +37,25 @@ torch.save(model.state_dict(), 'model_weights.pth')
 Downloading: "https://download.pytorch.org/models/vgg16-397923af.pth" to /var/lib/ci-user/.cache/torch/hub/checkpoints/vgg16-397923af.pth
 
  0%| | 0.00/528M [00:00<?, ?B/s]
- 9%|▊ | 45.8M/528M [00:00<00:01, 478MB/s]
- 17%|█▋ | 91.4M/528M [00:00<00:01, 435MB/s]
- 26%|██▌ | 138M/528M [00:00<00:00, 458MB/s]
- 34%|███▍ | 182M/528M [00:00<00:00, 446MB/s]
- 45%|████▍ | 235M/528M [00:00<00:00, 484MB/s]
- 53%|█████▎ | 281M/528M [00:00<00:00, 460MB/s]
- 62%|██████▏ | 326M/528M [00:00<00:00, 456MB/s]
- 71%|███████ | 372M/528M [00:00<00:00, 467MB/s]
- 79%|███████▉ | 417M/528M [00:00<00:00, 457MB/s]
- 87%|████████▋ | 461M/528M [00:01<00:00, 448MB/s]
- 96%|█████████▌| 507M/528M [00:01<00:00, 458MB/s]
-100%|██████████| 528M/528M [00:01<00:00, 460MB/s]
+ 5%|▌ | 27.1M/528M [00:00<00:01, 283MB/s]
+ 11%|█ | 57.5M/528M [00:00<00:01, 302MB/s]
+ 17%|█▋ | 87.9M/528M [00:00<00:01, 309MB/s]
+ 22%|██▏ | 117M/528M [00:00<00:01, 300MB/s]
+ 28%|██▊ | 146M/528M [00:00<00:01, 282MB/s]
+ 33%|███▎ | 176M/528M [00:00<00:01, 290MB/s]
+ 39%|███▉ | 205M/528M [00:00<00:01, 296MB/s]
+ 44%|████▍ | 234M/528M [00:00<00:01, 296MB/s]
+ 50%|████▉ | 262M/528M [00:00<00:00, 298MB/s]
+ 55%|█████▌ | 293M/528M [00:01<00:00, 304MB/s]
+ 61%|██████ | 322M/528M [00:01<00:00, 306MB/s]
+ 67%|██████▋ | 352M/528M [00:01<00:00, 294MB/s]
+ 72%|███████▏ | 382M/528M [00:01<00:00, 300MB/s]
+ 78%|███████▊ | 410M/528M [00:01<00:00, 291MB/s]
+ 83%|████████▎ | 438M/528M [00:01<00:00, 276MB/s]
+ 88%|████████▊ | 465M/528M [00:01<00:00, 279MB/s]
+ 93%|█████████▎| 492M/528M [00:01<00:00, 250MB/s]
+ 98%|█████████▊| 517M/528M [00:01<00:00, 216MB/s]
+100%|██████████| 528M/528M [00:02<00:00, 272MB/s]
 ```
 
 To load model weights, you need to create an instance of the same model first, and then load the parameters
@@ -147,7 +154,7 @@ This approach uses Python [pickle](https://docs.python.org/3/library/pickle.html
 - [Saving and Loading a General Checkpoint in PyTorch](https://pytorch.org/tutorials/recipes/recipes/saving_and_loading_a_general_checkpoint.html)
 - [Tips for loading an nn.Module from a checkpoint](https://pytorch.org/tutorials/recipes/recipes/module_load_state_dict_tips.html?highlight=loading%20nn%20module%20from%20checkpoint)
 
-**Total running time of the script:** (0 minutes 4.322 seconds)
+**Total running time of the script:** (0 minutes 5.586 seconds)
 
 [`Download Jupyter notebook: saveloadrun_tutorial.ipynb`](../../_downloads/11f1adacb7d237f2041ce267ac38abb6/saveloadrun_tutorial.ipynb)
 
